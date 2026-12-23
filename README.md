@@ -9,7 +9,6 @@
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=priyani-raj&color=8B5CF6&style=flat-square&label=PROFILE+VIEWS)
 
 </div>
 
@@ -164,17 +163,6 @@ A student-focused learning and productivity application designed to make everyda
 
 </div>
 
----
-
-## 🐍 My Contribution Journey
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/priyani-raj/priyani-raj/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" />
-
-</div>
-
----
 
 ## 🤝 Let's Connect!
 
